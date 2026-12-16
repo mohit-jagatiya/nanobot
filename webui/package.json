@@ -3,11 +3,13 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "sideEffects": ["**/*.css"],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "gallery": "vite --open /gallery.html",
-    "build": "tsc -p tsconfig.build.json && vite build",
+    "build": "node init && tsc -p tsconfig.build.json && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -p ../packages/client-core && tsc -p tsconfig.json",
     "typecheck:browser": "tsc -p tsconfig.browser.json",
