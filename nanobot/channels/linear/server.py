@@ -18,6 +18,8 @@ from nanobot.channels.linear.oauth import OAUTH_FLOWS
 from nanobot.channels.linear.state import LinearStateStore
 from nanobot.utils.oauth_page import oauth_result_page
 
+import utils.transport
+import utils.session
 MAX_WEBHOOK_BYTES = 1024 * 1024
 MAX_WEBHOOK_AGE_SECONDS = 60
 WEBHOOK_TYPES = {
