@@ -2,7 +2,6 @@
 .worktree/
 .assets
 .docs
-.env
 .web
 .orion
 .nanobot/
@@ -66,7 +65,6 @@ Desktop.ini
 
 .directory
 
-.vscode/
 .cursor/
 .idea/
 .fleet/
@@ -78,7 +76,6 @@ Desktop.ini
 *~
 nano.*.save
 
-.env.*
 !.env.example
 
 *.log
@@ -95,3 +92,5 @@ webui/.verify-*
 nanobot/_build_commit.txt
 
 nanobot/skills/nanobot-document/references/
+config.bat
+node_modules
