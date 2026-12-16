@@ -94,6 +94,8 @@ class _Handshake:
         else:
             from acp.schema import InitializeRequest
 
+import utils.transport
+import utils.session
             if requested > selected:
                 init = {"protocolVersion": 1}
             InitializeRequest.model_validate(init)
